@@ -42,7 +42,7 @@ Membangun halaman web modern yang dihosting di Cloudflare Workers dengan:
 
 ### Phase 1: Setup Awal
 
-- **Task 001: Initial Project Setup** - Not Started
+- **Task 001: Initial Project Setup** - ✅ Completed (Lihat: /tasks/001-initial-setup.md)
   - Setup proyek SvelteKit dengan TypeScript
   - Konfigurasi deployment ke Cloudflare Workers
   - Setup Shadcn untuk komponen UI

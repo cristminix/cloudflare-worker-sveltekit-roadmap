@@ -1,5 +1,7 @@
 # shadcn-svelte
 
+read @TAILWINDCSS-DOC.md for installing tailwindcss
+
 > shadcn-svelte is a collection of beautifully-designed, accessible components for Svelte and SvelteKit. It is built with TypeScript, Tailwind CSS, and Bits UI primitives. Open Source. Open Code. AI-Ready. It also comes with a command-line tool to install and manage components and a registry system to publish and distribute code.
 
 ## Overview

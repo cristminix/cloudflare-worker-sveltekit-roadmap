@@ -50,7 +50,7 @@ Membangun halaman web modern yang dihosting di Cloudflare Workers dengan:
 
 ### Phase 2: Core Implementation
 
-- **Task 002: Basic Page Layout** - Not Started
+- **Task 002: Basic Page Layout** - ✅ Completed (Lihat: /tasks/002-test-add-simple-shadcn-components.md)
 
   - Buat layout dasar dengan header, footer, dan konten utama
   - Implementasikan tema dasar (light/dark mode)
